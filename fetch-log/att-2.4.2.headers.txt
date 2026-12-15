@@ -1,0 +1,21 @@
+HTTP/2 200 
+server: nginx
+date: Tue, 15 Dec 2026 19:22:54 GMT
+content-type: application/json
+content-length: 29974
+vary: Origin
+cache-control: private, no-cache
+x-ratelimit-limit: 10
+x-ratelimit-remaining: 9
+x-ratelimit-reset: 59
+x-request-id: 96ba770ccdaa2cf6ec205939dd3717e1
+traceparent: 00-48e479f23729b8b943889997ab5e4574-a0cd946c270b1027-01
+x-frame-options: DENY
+x-content-type-options: nosniff
+x-xss-protection: 0
+referrer-policy: strict-origin-when-cross-origin
+permissions-policy: geolocation=(), camera=(), microphone=()
+x-robots-tag: noindex
+strict-transport-security: max-age=63072000; includeSubDomains; preload
+content-security-policy: default-src 'self'; script-src 'self' https://cdn.jsdelivr.net https://accounts.google.com https://static.cloudflareinsights.com; style-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net https://accounts.google.com; img-src 'self' data: blob: https:; font-src 'self' https://cdn.jsdelivr.net; connect-src 'self' wss://agentavow.com https://accounts.google.com https://cloudflareinsights.com; frame-src https://accounts.google.com; frame-ancestors 'none'; form-action 'self'; base-uri 'self'
+

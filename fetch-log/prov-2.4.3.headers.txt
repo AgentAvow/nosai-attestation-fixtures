@@ -1,0 +1,18 @@
+HTTP/2 200 
+date: Tue, 15 Dec 2026 19:23:29 GMT
+content-type: application/json
+content-length: 15349
+cf-ray: a6a7d2b7ff54ab6b-LAX
+cf-cache-status: HIT
+accept-ranges: bytes
+access-control-allow-origin: *
+age: 107330
+cache-control: public, max-age=31557600
+last-modified: Mon, 14 Dec 2026 13:34:38 GMT
+server: cloudflare
+vary: accept-encoding, accept
+x-github-backend: Kubernetes
+x-github-edge-region: iad
+x-github-request-id: DD00:2C4F3C:44180CC:4706548:6B1FF05B
+set-cookie: __cf_bm=ljitnFz4oG3ohHjwEIwpDAffSaBhOQ4KwKxy2XKSDfw-1797362609.91279-1.0.1.1-.Fbl32ahAMonO94Y.7NZEZV6bbpNluHsxV5OYDmoV_.cUsKt1lwDJi8a..jA5PAVFub5MrWJxE6IQ7.9WIpHwxevR3nth4v32gLVHrkHgVIkDZWe_mvQeCkfr_lGJBpd; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=npmjs.org; Expires=Tue, 15 Dec 2026 19:53:29 GMT
+

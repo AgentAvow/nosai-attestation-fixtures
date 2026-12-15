@@ -1,0 +1,290 @@
+{
+  "name": "nosai-attestation-fixtures",
+  "version": "1.0.0",
+  "description": "AgentAvow half of the NOSAI-Federation combined case (community Discussion #14): two version-specific AgentAvow attestations for an npm package, the exact tarballs they cover, and the signing key pinned by RFC 7638 thumbprint.",
+  "discussion": "https://github.com/NOSAI-Federation/community/discussions/14",
+  "producer": "AgentAvow (issuer did:web:agentgraph.co)",
+  "packageName": "@modelcontextprotocol/server-filesystem",
+  "hashAlgorithm": "sha256",
+  "retrievedAtSource": "HTTP Date response header of each fetch (recorded in fetch-log/); the fetching machine clock agreed to within 1 second",
+  "signingKey": {
+    "kid": "agentgraph-security-v1",
+    "rfc7638Thumbprint": "6U8Zqv4KpmzaI_MMt0-72wwKx7p72zvQdULYhS3uUWQ",
+    "jwk": {
+      "kty": "OKP",
+      "crv": "Ed25519",
+      "x": "JwovTLVbpgk85zlMNruTiLzp85dAucsZWngs8NisBFg"
+    },
+    "jwksFile": "keys/jwks.json"
+  },
+  "attestations": [
+    {
+      "packageVersion": "2.4.2",
+      "jwsFile": "attestations/2.4.2.jws",
+      "responseFile": "attestations/2.4.2.response.json",
+      "jwsHeader": {
+        "alg": "EdDSA",
+        "kid": "agentgraph-security-v1"
+      },
+      "type": "SecurityPostureAttestation",
+      "subject": "npm:@modelcontextprotocol/server-filesystem@2.4.2",
+      "targetId": "npm:@modelcontextprotocol/server-filesystem==2.4.2",
+      "artifactDigest": "sha256:b3baeb774e274e7c75fd7d2362f584106364e9abf486ded9a6d322d3cbc550d5",
+      "linkedRepo": {
+        "binding": "slsa-provenance",
+        "commit": "e849e7cd19678b358ec1cd0465a74e122b6443c1",
+        "url": "https://github.com/modelcontextprotocol/servers.git"
+      },
+      "provenanceBinding": "verified:github.com/modelcontextprotocol/servers@e849e7cd19678b358ec1cd0465a74e122b6443c1",
+      "rekorLogIndex": "4269483929",
+      "scannerVersion": "1.1.0+src.03cfb542a6e3",
+      "scoringRulesVersion": "scoring-v2",
+      "pointInTime": "2026-12-15T19:22:53.960155Z",
+      "scannedAt": "2026-12-15T19:22:54.805Z",
+      "issuedAt": "2026-12-15T19:22:54.808Z",
+      "expiresAt": "2026-12-16T19:22:54.808Z"
+    },
+    {
+      "packageVersion": "2.4.3",
+      "jwsFile": "attestations/2.4.3.jws",
+      "responseFile": "attestations/2.4.3.response.json",
+      "jwsHeader": {
+        "alg": "EdDSA",
+        "kid": "agentgraph-security-v1"
+      },
+      "type": "SecurityPostureAttestation",
+      "subject": "npm:@modelcontextprotocol/server-filesystem@2.4.3",
+      "targetId": "npm:@modelcontextprotocol/server-filesystem==2.4.3",
+      "artifactDigest": "sha256:dd56121cefdb0744d4b7ae2b67417f4cc54330189eb408ecb8fa4c6a08ea252c",
+      "linkedRepo": {
+        "binding": "slsa-provenance",
+        "commit": "172e0d52ae4add9ce7bbade3bfa842fce34157ce",
+        "url": "https://github.com/modelcontextprotocol/servers.git"
+      },
+      "provenanceBinding": "verified:github.com/modelcontextprotocol/servers@172e0d52ae4add9ce7bbade3bfa842fce34157ce",
+      "rekorLogIndex": "4344023135",
+      "scannerVersion": "1.1.0+src.03cfb542a6e3",
+      "scoringRulesVersion": "scoring-v2",
+      "pointInTime": "2026-12-15T19:22:55.653186Z",
+      "scannedAt": "2026-12-15T19:22:55.838Z",
+      "issuedAt": "2026-12-15T19:22:55.842Z",
+      "expiresAt": "2026-12-16T19:22:55.842Z"
+    }
+  ],
+  "tarballs": [
+    {
+      "packageVersion": "2.4.2",
+      "path": "tarballs/server-filesystem-2.4.2.tgz",
+      "sha256": "sha256:b3baeb774e274e7c75fd7d2362f584106364e9abf486ded9a6d322d3cbc550d5",
+      "registryIntegrity": "sha512-ay4FUqWpBqhsLAFh+LZUvVHsEAEE/LJARkiZEa+lun59Mdz0D/ZTvLxIWpoz0y5zCpVPskaNAgaNDGzlu1Ccxw==",
+      "registryShasum": "71170e6ee83ede657b4c69d6513e854bd0a028ee",
+      "integrityMatches": true,
+      "shasumMatches": true,
+      "registryPublishedAt": "2026-12-05T09:12:24.385Z"
+    },
+    {
+      "packageVersion": "2.4.3",
+      "path": "tarballs/server-filesystem-2.4.3.tgz",
+      "sha256": "sha256:dd56121cefdb0744d4b7ae2b67417f4cc54330189eb408ecb8fa4c6a08ea252c",
+      "registryIntegrity": "sha512-g+5xMPY87CCmzLOiWkv5bL9P7cNLGrO51NErCtEGge7R4tsTqOlIWYUcYXV1SxfDdYpTLtqL2+SiWdrZXHlkVQ==",
+      "registryShasum": "f3cf96938f66881216835c262a5be84771629e1b",
+      "integrityMatches": true,
+      "shasumMatches": true,
+      "registryPublishedAt": "2026-12-11T08:14:05.823Z"
+    }
+  ],
+  "registry": {
+    "packumentFile": "registry/packument.json"
+  },
+  "substitutionControls": [
+    {
+      "attestation": "2.4.2",
+      "tarball": "2.4.3",
+      "expected": "reject"
+    },
+    {
+      "attestation": "2.4.3",
+      "tarball": "2.4.2",
+      "expected": "reject"
+    }
+  ],
+  "files": [
+    {
+      "path": "attestations/2.4.2.response.json",
+      "sha256": "8918a145cc7c36358776e62eb5510e7467c279c21066532d191608d186cfb9c5",
+      "size": 29974,
+      "sourceUrl": "https://agentavow.com/api/v1/public/scan/package/npm/@modelcontextprotocol/server-filesystem?version=2.4.2",
+      "httpStatus": 200,
+      "retrievedAt": "2026-12-15T19:22:54Z",
+      "note": "raw HTTP response body, unmodified"
+    },
+    {
+      "path": "attestations/2.4.2.jws",
+      "sha256": "0727d3c8300006db1f8e2a1101e0311709a9192df6818d855f306c37afc2d05b",
+      "size": 4061,
+      "sourceUrl": "https://agentavow.com/api/v1/public/scan/package/npm/@modelcontextprotocol/server-filesystem?version=2.4.2",
+      "httpStatus": 200,
+      "retrievedAt": "2026-12-15T19:22:54Z",
+      "note": "the \"jws\" field of the response, extracted byte for byte (no trailing newline)"
+    },
+    {
+      "path": "tarballs/server-filesystem-2.4.2.tgz",
+      "sha256": "b3baeb774e274e7c75fd7d2362f584106364e9abf486ded9a6d322d3cbc550d5",
+      "size": 77638,
+      "sourceUrl": "https://registry.npmjs.org/@modelcontextprotocol/server-filesystem/-/server-filesystem-2.4.2.tgz",
+      "httpStatus": 200,
+      "retrievedAt": "2026-12-15T19:23:11Z",
+      "note": "npm dist.tarball, unmodified"
+    },
+    {
+      "path": "registry/npm-attestations-2.4.2.json",
+      "sha256": "7ac2a6254eefb5ced1cdd8b833d106dfbe5fc9898037a4cd968883a1d0167f8f",
+      "size": 15120,
+      "sourceUrl": "https://registry.npmjs.org/-/npm/v1/attestations/@modelcontextprotocol%2fserver-filesystem@2.4.2",
+      "httpStatus": 200,
+      "retrievedAt": "2026-12-15T19:23:29Z",
+      "note": "npm registry's provenance bundle for this version (dist.attestations.url), unmodified"
+    },
+    {
+      "path": "attestations/2.4.3.response.json",
+      "sha256": "9fc82e014c20b0d3c94c1886174aa7d25f950f962edaf96a2ac9f8686d250c51",
+      "size": 32777,
+      "sourceUrl": "https://agentavow.com/api/v1/public/scan/package/npm/@modelcontextprotocol/server-filesystem?version=2.4.3",
+      "httpStatus": 200,
+      "retrievedAt": "2026-12-15T19:22:55Z",
+      "note": "raw HTTP response body, unmodified"
+    },
+    {
+      "path": "attestations/2.4.3.jws",
+      "sha256": "840d6d0e0c58c0342718378f62c646dcf1727ec5a9f7fe528adb20cc4709db66",
+      "size": 4112,
+      "sourceUrl": "https://agentavow.com/api/v1/public/scan/package/npm/@modelcontextprotocol/server-filesystem?version=2.4.3",
+      "httpStatus": 200,
+      "retrievedAt": "2026-12-15T19:22:55Z",
+      "note": "the \"jws\" field of the response, extracted byte for byte (no trailing newline)"
+    },
+    {
+      "path": "tarballs/server-filesystem-2.4.3.tgz",
+      "sha256": "dd56121cefdb0744d4b7ae2b67417f4cc54330189eb408ecb8fa4c6a08ea252c",
+      "size": 82724,
+      "sourceUrl": "https://registry.npmjs.org/@modelcontextprotocol/server-filesystem/-/server-filesystem-2.4.3.tgz",
+      "httpStatus": 200,
+      "retrievedAt": "2026-12-15T19:23:11Z",
+      "note": "npm dist.tarball, unmodified"
+    },
+    {
+      "path": "registry/npm-attestations-2.4.3.json",
+      "sha256": "834748b65f52edd69008600604f73501380b530cf2b1a29b9356c04b01b440d8",
+      "size": 15349,
+      "sourceUrl": "https://registry.npmjs.org/-/npm/v1/attestations/@modelcontextprotocol%2fserver-filesystem@2.4.3",
+      "httpStatus": 200,
+      "retrievedAt": "2026-12-15T19:23:29Z",
+      "note": "npm registry's provenance bundle for this version (dist.attestations.url), unmodified"
+    },
+    {
+      "path": "registry/packument.json",
+      "sha256": "6233f25deb56be90e31b786a9775bb01eaca2edb6751b5af59b647596ecfa3e7",
+      "size": 123634,
+      "sourceUrl": "https://registry.npmjs.org/@modelcontextprotocol/server-filesystem",
+      "httpStatus": 200,
+      "retrievedAt": "2026-12-15T19:23:12Z",
+      "note": "npm packument, unmodified"
+    },
+    {
+      "path": "keys/jwks.json",
+      "sha256": "32cb562f1ea4d99676826012cf63cc79f7d3eb99ca69f0180c51e8f1e55fce04",
+      "size": 4159,
+      "sourceUrl": "https://agentgraph.co/.well-known/jwks.json",
+      "httpStatus": 200,
+      "retrievedAt": "2026-12-15T19:23:12Z",
+      "note": "public JWKS, unmodified"
+    },
+    {
+      "path": "keys/key-revocations.json",
+      "sha256": "2ccf5b00836e6e3df7b8ecca4cd2afced0cd5da45d6141185b4168273a1aa461",
+      "size": 1441,
+      "sourceUrl": "https://agentavow.com/.well-known/key-revocations.json",
+      "httpStatus": 200,
+      "retrievedAt": "2026-12-15T19:23:12Z",
+      "note": "signed key-revocation list at fetch time, unmodified"
+    },
+    {
+      "path": "fetch-log/att-2.4.2.headers.txt",
+      "sha256": "0d634a419d183a909f2e02eca31c470d339cf1f73caef65a8cd08b98de8fad95",
+      "size": 1163,
+      "note": "HTTP response headers recorded by curl -D for the matching fetch"
+    },
+    {
+      "path": "fetch-log/att-2.4.3.headers.txt",
+      "sha256": "953415ee0552ddf0c06bd7ebca87170e82a575c6d6c503e55a20e0639d40d6cc",
+      "size": 1163,
+      "note": "HTTP response headers recorded by curl -D for the matching fetch"
+    },
+    {
+      "path": "fetch-log/tgz-2.4.2.headers.txt",
+      "sha256": "1fed7dc759fabfcc2e26c275277d292a18c975d5f731c84da9a38df477e2238f",
+      "size": 732,
+      "note": "HTTP response headers recorded by curl -D for the matching fetch"
+    },
+    {
+      "path": "fetch-log/tgz-2.4.3.headers.txt",
+      "sha256": "4e44f628a896f264f605c76b5b8985be5dbcf84c16d206ca7b12d4762c1c6717",
+      "size": 732,
+      "note": "HTTP response headers recorded by curl -D for the matching fetch"
+    },
+    {
+      "path": "fetch-log/prov-2.4.2.headers.txt",
+      "sha256": "1b5a148296ff9c37e25339928267901d21f046ccfa5af7952242262777a27f49",
+      "size": 722,
+      "note": "HTTP response headers recorded by curl -D for the matching fetch"
+    },
+    {
+      "path": "fetch-log/prov-2.4.3.headers.txt",
+      "sha256": "bcde65e73048f4e519672842354e824be68a6245a796e8af1ac7755d72fb1508",
+      "size": 810,
+      "note": "HTTP response headers recorded by curl -D for the matching fetch"
+    },
+    {
+      "path": "fetch-log/packument.headers.txt",
+      "sha256": "76658006252b13f85d2a4363903d8084e85cdff890cabc2207cd9086fe77d2fd",
+      "size": 730,
+      "note": "HTTP response headers recorded by curl -D for the matching fetch"
+    },
+    {
+      "path": "fetch-log/jwks.headers.txt",
+      "sha256": "4faf5b190043840541ac7f1c0ef41b49238f6ebb17838cef51a515a725e9c62f",
+      "size": 1102,
+      "note": "HTTP response headers recorded by curl -D for the matching fetch"
+    },
+    {
+      "path": "fetch-log/rev.headers.txt",
+      "sha256": "2c83c365740f54e7e6e25c184602f303cea99457a38db96e6e189938dd299116",
+      "size": 1102,
+      "note": "HTTP response headers recorded by curl -D for the matching fetch"
+    },
+    {
+      "path": "third-party-licenses/modelcontextprotocol-server-filesystem-LICENSE",
+      "sha256": "0382b0057770ca05e9c350a50aa3b1c1fea84da0bc81d723bf00b9aa841be58a",
+      "size": 12227,
+      "note": "package/LICENSE from the tarballs, byte-identical in 2.4.2 and 2.4.3"
+    },
+    {
+      "path": "README.md",
+      "sha256": "a39e8891f70024eb20c8270cca20b9e6e3780f9fb9f89cdb1145bcd10bb92471",
+      "size": 6746,
+      "note": "written for this package"
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "18e1c438c08f936193c2f9448cbce1d3ed18357323e045a9618d15f00292c4c1",
+      "size": 2788,
+      "note": "written for this package"
+    },
+    {
+      "path": "verify.mjs",
+      "sha256": "5db7e3a26cea59cb55b3d7160c65567f626d98f0314922b7544a30f5ddf9c99d",
+      "size": 7086,
+      "note": "written for this package"
+    }
+  ]
+}

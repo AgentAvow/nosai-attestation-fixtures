@@ -1,0 +1,16 @@
+HTTP/2 200 
+date: Tue, 15 Dec 2026 19:23:12 GMT
+content-type: application/json
+content-length: 123634
+cf-ray: a6a7d24a1ba4df4c-LAX
+cf-cache-status: HIT
+accept-ranges: bytes
+access-control-allow-origin: *
+age: 60
+cache-control: public, max-age=300
+etag: "d28a5a00cec5f2fd28af3fa8cb7a8134"
+last-modified: Fri, 11 Dec 2026 08:14:07 GMT
+server: cloudflare
+vary: accept-encoding, accept
+set-cookie: __cf_bm=ALd9_L6R8aEkK2Dkd7_btD7ubE2CLokZX_30PWPNT08-1797362592.3333595-1.0.1.1-mKhiwsOUB8oUbwJEMiLaP3i3HCo85vH0BSHzIc0bi7vRWNh7hEK8QZBdNapyjQWcfIWZYiOrR_H4WhKZ9ftia3gKqeZMf2TCys.hvDRLX9.qYS8irohX_sKsuKjKUbDM; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=npmjs.org; Expires=Tue, 15 Dec 2026 19:53:12 GMT
+
