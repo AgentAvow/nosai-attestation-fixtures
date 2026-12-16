@@ -1,0 +1,10 @@
+{
+  "type": "nosai-fixture-relying-party-policy-v1",
+  "description": "The relying party's policy in force at evaluation_time for relying on an attestation for a new decision.",
+  "require_signature_by_pinned_key": true,
+  "require_fresh_revocation_list_and_key_not_revoked": true,
+  "require_unexpired_at_evaluation_time": true,
+  "accepted_scoring_rules_versions": [
+    "scoring-v2"
+  ]
+}

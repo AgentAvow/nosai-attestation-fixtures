@@ -1,0 +1,28 @@
+{
+  "payload": {
+    "type": "agentavow-key-revocations-v1",
+    "issuer": "did:example:agentavow-nosai-fixture-issuer",
+    "issuedAt": "2026-12-12T00:00:00.000Z",
+    "nextUpdate": "2026-12-13T00:00:00.000Z",
+    "keysCovered": [
+      {
+        "kid": "agentavow-fixture-scan",
+        "thumbprint": "1VZvHIHQi22-QE0R_ZqJsd5NYWk1E92ceUURU8WR7Bc"
+      },
+      {
+        "kid": "agentavow-fixture-scan",
+        "thumbprint": "dalmGLKlCDYkVaWajQEzVB5sGZo8YJtjwmWdrhGr_hc"
+      }
+    ],
+    "revocations": [
+      {
+        "kid": "agentavow-fixture-scan",
+        "thumbprint": "dalmGLKlCDYkVaWajQEzVB5sGZo8YJtjwmWdrhGr_hc",
+        "effectiveFrom": "2026-12-10T00:00:00Z",
+        "reason": "key_compromise",
+        "notice": "https://example.com/nosai-fixture/revocation-notice"
+      }
+    ]
+  },
+  "jws": "eyJhbGciOiJFZERTQSIsImtpZCI6ImFnZW50YXZvdy1maXh0dXJlLXNjYW4ifQ.eyJpc3N1ZWRBdCI6IjIwMjYtMTItMTJUMDA6MDA6MDAuMDAwWiIsImlzc3VlciI6ImRpZDpleGFtcGxlOmFnZW50YXZvdy1ub3NhaS1maXh0dXJlLWlzc3VlciIsImtleXNDb3ZlcmVkIjpbeyJraWQiOiJhZ2VudGF2b3ctZml4dHVyZS1zY2FuIiwidGh1bWJwcmludCI6IjFWWnZISUhRaTIyLVFFMFJfWnFKc2Q1TllXazFFOTJjZVVVUlU4V1I3QmMifSx7ImtpZCI6ImFnZW50YXZvdy1maXh0dXJlLXNjYW4iLCJ0aHVtYnByaW50IjoiZGFsbUdMS2xDRFlrVmFXYWpRRXpWQjVzR1pvOFlKdGp3bVdkcmhHcl9oYyJ9XSwibmV4dFVwZGF0ZSI6IjIwMjYtMTItMTNUMDA6MDA6MDAuMDAwWiIsInJldm9jYXRpb25zIjpbeyJlZmZlY3RpdmVGcm9tIjoiMjAyNi0xMi0xMFQwMDowMDowMFoiLCJraWQiOiJhZ2VudGF2b3ctZml4dHVyZS1zY2FuIiwibm90aWNlIjoiaHR0cHM6Ly9leGFtcGxlLmNvbS9ub3NhaS1maXh0dXJlL3Jldm9jYXRpb24tbm90aWNlIiwicmVhc29uIjoia2V5X2NvbXByb21pc2UiLCJ0aHVtYnByaW50IjoiZGFsbUdMS2xDRFlrVmFXYWpRRXpWQjVzR1pvOFlKdGp3bVdkcmhHcl9oYyJ9XSwidHlwZSI6ImFnZW50YXZvdy1rZXktcmV2b2NhdGlvbnMtdjEifQ.VS0GvjR9L3V-4k0c-7-okdo58T8VQFeJTOayz4DbrHjxDcSCM-n0x918g83EmhklNbiI81Evor0osgQ2mEGwDg"
+}

@@ -1,0 +1,12 @@
+{
+  "keys": [
+    {
+      "kty": "OKP",
+      "crv": "Ed25519",
+      "x": "5NTP8apqZAO5YckfN_1G3OYkztZd5i_dEUxs4UJg6lk",
+      "kid": "agentavow-fixture-scan",
+      "use": "sig",
+      "alg": "EdDSA"
+    }
+  ]
+}

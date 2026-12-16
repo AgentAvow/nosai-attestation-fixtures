@@ -1,0 +1,46 @@
+{
+  "type": "nosai-fixture-scoring-rules-excerpt-v1",
+  "description": "An excerpt of AgentAvow's scoring rules, enough to decide the input class of this case. Both versions are real; the excerpt restates them over the signed field names.",
+  "current_at_evaluation_time": "scoring-v2",
+  "input_class": "A GitHub repository scan (scan.coverage.surface \"github\") with no findings at all (findings.total 0, items empty) and fewer than 8 files read (scan.filesScanned). For this class the full rules reduce to the procedure below.",
+  "procedure": [
+    "If the single-skill exemption holds, the decision is \"safe\".",
+    "Otherwise the decision is \"review\", with reason \"too little code to check: N files read\" (N = scan.filesScanned)."
+  ],
+  "single_skill_exemption_all_of": [
+    "scan.coverage.surface is \"github\"",
+    "scan.coverage.skill_repo.skill_md is a non-empty string and skill_repo.skill_mds is 1",
+    "skill_repo.files_outside, skill_files_unread, symlinks, submodules, owner_excludes and skill_ungraded are all 0",
+    "scan.toolDigests has a key equal to skill_repo.skill_md",
+    "OTHER_SKILL_MD_TEST: no other key of scan.toolDigests counts as another SKILL.md (the test differs by version, below)",
+    "scan.filesScanned is at least 1 and equals scan.filesTotal",
+    "scan.sampled is false",
+    "scan.coverageGaps is absent or {}",
+    "findings critical, critical_all, high, high_all and medium are 0, and no item at medium or above other than kind \"capability\""
+  ],
+  "versions": {
+    "scoring-v1": {
+      "other_skill_md_test": "a key counts as another SKILL.md if, lowercased, it ENDS WITH \"skill.md\"",
+      "source": {
+        "repository": "https://github.com/AgentAvow/AgentAvow",
+        "commit": "a0330d6b",
+        "path": "src/scanner/verdict.py",
+        "function": "single_skill_repo_read_in_full",
+        "line": "if any(isinstance(k, str) and k != md and k.lower().endswith(\"skill.md\") for k in digests):"
+      },
+      "current_from": "2026-12-11T20:58:44Z"
+    },
+    "scoring-v2": {
+      "other_skill_md_test": "a key counts as another SKILL.md only if, lowercased, its last path segment EQUALS \"skill.md\"",
+      "source": {
+        "repository": "https://github.com/AgentAvow/AgentAvow",
+        "commit": "6d7892fd",
+        "path": "src/scanner/verdict.py",
+        "function": "single_skill_repo_read_in_full",
+        "line": "if any(isinstance(k, str) and k != md and k.rsplit(\"/\", 1)[-1].lower() == \"skill.md\" for k in digests):"
+      },
+      "current_from": "2026-12-12T01:51:16Z"
+    }
+  },
+  "out_of_scope": "trustScore and trustTier are not part of any claim in this case and are not in the signed fields."
+}

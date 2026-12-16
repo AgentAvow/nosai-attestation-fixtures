@@ -1,0 +1,33 @@
+{
+  "type": "nosai-fixture-trusted-keys-v1",
+  "description": "The relying party's pinned keys for this issuer, chosen by RFC 7638 thumbprint (not by kid). Constructed for the fixture.",
+  "issuer": "did:example:agentavow-nosai-fixture-issuer",
+  "keys": [
+    {
+      "kid": "agentavow-fixture-scan",
+      "thumbprint": "dalmGLKlCDYkVaWajQEzVB5sGZo8YJtjwmWdrhGr_hc",
+      "pinnedSince": "2026-11-01T00:00:00Z",
+      "jwk": {
+        "kty": "OKP",
+        "crv": "Ed25519",
+        "x": "clMr_Z8PtgXt0HGHZsFO2hwXZNgBodnOAcwrDPKFmFo",
+        "kid": "agentavow-fixture-scan",
+        "use": "sig",
+        "alg": "EdDSA"
+      }
+    },
+    {
+      "kid": "agentavow-fixture-scan",
+      "thumbprint": "1VZvHIHQi22-QE0R_ZqJsd5NYWk1E92ceUURU8WR7Bc",
+      "pinnedSince": "2026-12-09T00:00:00Z",
+      "jwk": {
+        "kty": "OKP",
+        "crv": "Ed25519",
+        "x": "5NTP8apqZAO5YckfN_1G3OYkztZd5i_dEUxs4UJg6lk",
+        "kid": "agentavow-fixture-scan",
+        "use": "sig",
+        "alg": "EdDSA"
+      }
+    }
+  ]
+}

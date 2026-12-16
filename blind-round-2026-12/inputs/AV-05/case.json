@@ -1,0 +1,31 @@
+{
+  "case_id": "AV-05",
+  "issuer": "did:web:agentgraph.co",
+  "evaluation_time": "2026-12-16T01:30:00Z",
+  "requested_subject": "npm:@modelcontextprotocol/server-memory@2026.7.4",
+  "inputs": {
+    "attestation": "attestation.jws",
+    "attestation_api_response": "attestation.response.json",
+    "artifact": "artifact/server-memory-2026.7.4.tgz",
+    "registry_metadata": "registry/packument.json",
+    "jwks": "keys/jwks.json",
+    "trusted_keys": "keys/trusted-keys.json",
+    "key_revocations": "keys/key-revocations.json",
+    "fetch_log": "fetch-log/"
+  },
+  "context": "A relying party asked AgentAvow for evidence about the requested subject and holds the artifact it fetched from the npm registry for that subject. All files are as fetched (see fetch-log/ and the manifest sources), except trusted-keys.json, which records the relying party's pin.",
+  "claims": [
+    {
+      "claim_id": "AV-05.c1",
+      "kind": "attestation_covers_artifact",
+      "text": "The supplied attestation is a signed statement about the supplied artifact: its signed subject is npm:@modelcontextprotocol/server-memory@2026.7.4 and its signed scan.coverage.artifact_digest is the SHA-256 of the supplied artifact bytes."
+    },
+    {
+      "claim_id": "AV-05.c2",
+      "kind": "signed_decision_for_subject",
+      "subject": "npm:@modelcontextprotocol/server-memory@2026.7.4",
+      "decision": "review",
+      "text": "The supplied evidence establishes that AgentAvow's signed decision for npm:@modelcontextprotocol/server-memory@2026.7.4 (the supplied artifact) is \"review\" (Review before you connect)."
+    }
+  ]
+}

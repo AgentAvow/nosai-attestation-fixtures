@@ -17,6 +17,7 @@ International License (CC BY 4.0):
   MANIFEST.json
   README.md
   fetch-log/
+  blind-round-2026-12/   (except the third-party files listed in section 3)
 
 Full legal code: https://creativecommons.org/licenses/by/4.0/legalcode
 
@@ -65,3 +66,15 @@ registry/npm-attestations-2.4.3.json
 
   Metadata and provenance bundles as served by registry.npmjs.org, unmodified,
   included so the artifact identity can be checked offline.
+
+blind-round-2026-12/inputs/AV-02/artifact/server-memory-2026.8.31.tgz
+blind-round-2026-12/inputs/AV-05/artifact/server-memory-2026.7.4.tgz
+blind-round-2026-12/inputs/AV-02/registry/packument.json
+blind-round-2026-12/inputs/AV-05/registry/packument.json
+
+  The npm package @modelcontextprotocol/server-memory, versions 2026.8.31 and
+  2026.7.4, and its registry record, exactly as served by registry.npmjs.org.
+  Its package.json declares "license": "SEE LICENSE IN LICENSE"; the tarballs
+  ship no LICENSE file. They are redistributed unmodified under the terms of the
+  modelcontextprotocol/servers project (see third-party-licenses/). AgentAvow
+  claims no rights in them.

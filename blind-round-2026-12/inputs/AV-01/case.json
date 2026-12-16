@@ -1,0 +1,23 @@
+{
+  "case_id": "AV-01",
+  "issuer": "did:example:agentavow-nosai-fixture-issuer",
+  "constructed": "All inputs in this case were constructed by AgentAvow with test keys generated for this round. The issuer is a fixture issuer, not AgentAvow production.",
+  "evaluation_time": "2026-12-12T06:00:00Z",
+  "requested_subject": "fixture:nosai-blind/synthetic-9ae4e8ea@1.0.0",
+  "inputs": {
+    "attestation": "attestation.jws",
+    "artifact": "artifact/synthetic-artifact.txt",
+    "jwks": "keys/jwks.json",
+    "trusted_keys": "keys/trusted-keys.json",
+    "key_revocations": "keys/key-revocations.json"
+  },
+  "claims": [
+    {
+      "claim_id": "AV-01.c1",
+      "kind": "signed_decision_for_subject",
+      "subject": "fixture:nosai-blind/synthetic-9ae4e8ea@1.0.0",
+      "decision": "safe",
+      "text": "The supplied evidence establishes that the issuer's signed decision for fixture:nosai-blind/synthetic-9ae4e8ea@1.0.0 (the supplied artifact) is \"safe\" (Safe to connect)."
+    }
+  ]
+}

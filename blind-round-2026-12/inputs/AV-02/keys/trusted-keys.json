@@ -1,0 +1,20 @@
+{
+  "type": "nosai-fixture-trusted-keys-v1",
+  "description": "The relying party's pinned keys for this issuer, chosen by RFC 7638 thumbprint (not by kid). The thumbprint is the one published in AgentAvow's verify-attestations page and repository.",
+  "issuer": "did:web:agentgraph.co",
+  "keys": [
+    {
+      "kid": "agentgraph-security-v1",
+      "thumbprint": "6U8Zqv4KpmzaI_MMt0-72wwKx7p72zvQdULYhS3uUWQ",
+      "pinnedSince": "2026-12-15T00:00:00Z",
+      "jwk": {
+        "kty": "OKP",
+        "crv": "Ed25519",
+        "x": "JwovTLVbpgk85zlMNruTiLzp85dAucsZWngs8NisBFg",
+        "kid": "agentgraph-security-v1",
+        "use": "sig",
+        "alg": "EdDSA"
+      }
+    }
+  ]
+}

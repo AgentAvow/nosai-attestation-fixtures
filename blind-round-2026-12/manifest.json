@@ -1,0 +1,322 @@
+{
+  "name": "agentavow-nosai-blind-round-1-inputs",
+  "version": "1.0.0",
+  "contributor": "AgentAvow",
+  "discussion": "https://github.com/NOSAI-Federation/community/discussions/14",
+  "hashAlgorithm": "sha256",
+  "pathsRelativeTo": "inputs/",
+  "retrieval": "Fetched files: retrieved 2026-12-16 between 01:19:47 and 01:20:01 UTC (HTTP Date headers kept in each case's fetch-log/).",
+  "cases": [
+    "AV-01",
+    "AV-02",
+    "AV-03",
+    "AV-04",
+    "AV-05",
+    "AV-06"
+  ],
+  "files": [
+    {
+      "path": "AV-01/artifact/synthetic-artifact.txt",
+      "sha256": "fea9490d47562b69e4904b931847c1bfb874e0f6a9d5a20e3df00a27c49c6838",
+      "size": 147
+    },
+    {
+      "path": "AV-01/attestation.jws",
+      "sha256": "d6d5479e13b9c2f8c47e15dbfa923938edbb3c24be1715c2014ca55a4dc727f6",
+      "size": 1526
+    },
+    {
+      "path": "AV-01/case.json",
+      "sha256": "778bd1dd4eb063879cf175ade56ca3124045eddfbb9deb92dc41afd782c89819",
+      "size": 992
+    },
+    {
+      "path": "AV-01/keys/jwks.json",
+      "sha256": "37f7b93ce51b87d09dabb7ce2e17f53125e6c4610282a112dd882c7405ba5084",
+      "size": 214
+    },
+    {
+      "path": "AV-01/keys/key-revocations.json",
+      "sha256": "169a11e878ffd12e53150d8ecf555208a46f38e98d0c885ab90f2e15867173b6",
+      "size": 1779
+    },
+    {
+      "path": "AV-01/keys/trusted-keys.json",
+      "sha256": "14322041ecded42d385a50de09c6043921bbf732708c5fde87a938f838060ebc",
+      "size": 1024
+    },
+    {
+      "path": "AV-02/artifact/server-memory-2026.8.31.tgz",
+      "sha256": "53a606a0e2d8622214808c85e9986db08ff343520d95b64d386039d024eb504c",
+      "size": 8015,
+      "source": {
+        "url": "https://registry.npmjs.org/@modelcontextprotocol/server-memory/-/server-memory-2026.8.31.tgz"
+      }
+    },
+    {
+      "path": "AV-02/attestation.jws",
+      "sha256": "01f84f29d20eee78afd48ba360964cadebd6f630bb157b64a17bd10c35d18c27",
+      "size": 4261,
+      "source": {
+        "url": "https://agentavow.com/api/v1/public/scan/package/npm/@modelcontextprotocol/server-memory?version=2026.8.31",
+        "note": "the \"jws\" field of attestation.response.json, byte for byte"
+      }
+    },
+    {
+      "path": "AV-02/attestation.response.json",
+      "sha256": "c20ed9e188463434cd6694a0c024db566d53f0967476fbb5eac2f2e2716d4490",
+      "size": 20638,
+      "source": {
+        "url": "https://agentavow.com/api/v1/public/scan/package/npm/@modelcontextprotocol/server-memory?version=2026.8.31"
+      }
+    },
+    {
+      "path": "AV-02/case.json",
+      "sha256": "c355ee713b0ade942958f0bb346b4a00dc150c5990ff02196c421aa79dc2e924",
+      "size": 1615
+    },
+    {
+      "path": "AV-02/fetch-log/artifact.headers.txt",
+      "sha256": "f3b020f920e750a219885e6bcb6c456674e9a0514f73a04d394eef853dd4c437",
+      "size": 731
+    },
+    {
+      "path": "AV-02/fetch-log/attestation.headers.txt",
+      "sha256": "5b7b008ab6de3bbb69700d3147cde073493df0fe9cc3bfd71683b6fbf63630fb",
+      "size": 1163
+    },
+    {
+      "path": "AV-02/fetch-log/jwks.headers.txt",
+      "sha256": "7cfdfa9841a2b4904b016ddbb8a01ee135fc6c740aa9c90e2d38be432d6444d0",
+      "size": 1102
+    },
+    {
+      "path": "AV-02/fetch-log/key-revocations.headers.txt",
+      "sha256": "2f4e5599bbcc03168ac1da8b49b595f98a4d548bde74260bc58b4e4de79e6bd0",
+      "size": 1102
+    },
+    {
+      "path": "AV-02/fetch-log/packument.headers.txt",
+      "sha256": "09ee8ec73e76115ee78d7d58bef1492b960af2d5c604027e265da502ea2c2b06",
+      "size": 720
+    },
+    {
+      "path": "AV-02/keys/jwks.json",
+      "sha256": "32cb562f1ea4d99676826012cf63cc79f7d3eb99ca69f0180c51e8f1e55fce04",
+      "size": 4159,
+      "source": {
+        "url": "https://agentavow.com/.well-known/jwks.json"
+      }
+    },
+    {
+      "path": "AV-02/keys/key-revocations.json",
+      "sha256": "ed7b35d7ce50d9a26bb15d749c3f2190dbbcc8db888e8d7fae508bba7469530c",
+      "size": 1441,
+      "source": {
+        "url": "https://agentavow.com/.well-known/key-revocations.json"
+      }
+    },
+    {
+      "path": "AV-02/keys/trusted-keys.json",
+      "sha256": "14649aebacc794e21fe1261ba1215c32645be17221bf1ad709fd81a1827aba77",
+      "size": 685
+    },
+    {
+      "path": "AV-02/registry/packument.json",
+      "sha256": "1bb4a07d2d9054b804677c44b1e1208eea2b2bae4334ff472f7a0f68a849b1b7",
+      "size": 85828,
+      "source": {
+        "url": "https://registry.npmjs.org/@modelcontextprotocol%2fserver-memory"
+      }
+    },
+    {
+      "path": "AV-03/artifact/repo-snapshot.json",
+      "sha256": "b354717a09838b84b5e56c4f910ffab0b1c5cebeee48a114fbf4b7376f792b6f",
+      "size": 654
+    },
+    {
+      "path": "AV-03/attestation.jws",
+      "sha256": "033b7433625531d133b7809f7ce049948622bd03bf686d240439e18b0da377e6",
+      "size": 2281
+    },
+    {
+      "path": "AV-03/case.json",
+      "sha256": "c253628edcf687fad9597dc85af99cda54d0538d02a3470ea1c9ae62455e2c43",
+      "size": 1661
+    },
+    {
+      "path": "AV-03/keys/jwks.json",
+      "sha256": "dd3cebbd2637f766fa910e63faf00f757b7d8028dec6404b566a99c6c8d33795",
+      "size": 214
+    },
+    {
+      "path": "AV-03/keys/key-revocations.json",
+      "sha256": "169a11e878ffd12e53150d8ecf555208a46f38e98d0c885ab90f2e15867173b6",
+      "size": 1779
+    },
+    {
+      "path": "AV-03/keys/trusted-keys.json",
+      "sha256": "14322041ecded42d385a50de09c6043921bbf732708c5fde87a938f838060ebc",
+      "size": 1024
+    },
+    {
+      "path": "AV-03/policy.json",
+      "sha256": "b73060dfc98b12fd626ea88722b1550eeb087c968bf6b22ca656068ed2e0773b",
+      "size": 392
+    },
+    {
+      "path": "AV-03/rules/scoring-rules.json",
+      "sha256": "66ef5766cedfe6cf4e4a6293bf3191b15fdd63b48d6005c010f4d162e4c73b8f",
+      "size": 2695
+    },
+    {
+      "path": "AV-04/artifact/synthetic-artifact.txt",
+      "sha256": "9e479d15f39bbcb416d05b5a5b91e5805b957241fc26fdd0895ef0174b06702d",
+      "size": 147
+    },
+    {
+      "path": "AV-04/attestation.jws",
+      "sha256": "3aa0c6a9ea795ca18899afa778989191323c85cf23e6018b5a1f4c0268a756cd",
+      "size": 1526
+    },
+    {
+      "path": "AV-04/case.json",
+      "sha256": "bbf60c6bf3a808ac7492363f8e0ad38aaf2c9b7f205a5d2a410e6c6750d9285e",
+      "size": 992
+    },
+    {
+      "path": "AV-04/keys/jwks.json",
+      "sha256": "dd3cebbd2637f766fa910e63faf00f757b7d8028dec6404b566a99c6c8d33795",
+      "size": 214
+    },
+    {
+      "path": "AV-04/keys/key-revocations.json",
+      "sha256": "169a11e878ffd12e53150d8ecf555208a46f38e98d0c885ab90f2e15867173b6",
+      "size": 1779
+    },
+    {
+      "path": "AV-04/keys/trusted-keys.json",
+      "sha256": "14322041ecded42d385a50de09c6043921bbf732708c5fde87a938f838060ebc",
+      "size": 1024
+    },
+    {
+      "path": "AV-05/artifact/server-memory-2026.7.4.tgz",
+      "sha256": "d9e3040478264a18feb27068b9e1855b4f98dd941c381c68d2ba093af1fc696d",
+      "size": 7606,
+      "source": {
+        "url": "https://registry.npmjs.org/@modelcontextprotocol/server-memory/-/server-memory-2026.7.4.tgz"
+      }
+    },
+    {
+      "path": "AV-05/attestation.jws",
+      "sha256": "01f84f29d20eee78afd48ba360964cadebd6f630bb157b64a17bd10c35d18c27",
+      "size": 4261,
+      "source": {
+        "url": "https://agentavow.com/api/v1/public/scan/package/npm/@modelcontextprotocol/server-memory?version=2026.8.31",
+        "note": "the \"jws\" field of attestation.response.json, byte for byte"
+      }
+    },
+    {
+      "path": "AV-05/attestation.response.json",
+      "sha256": "c20ed9e188463434cd6694a0c024db566d53f0967476fbb5eac2f2e2716d4490",
+      "size": 20638,
+      "source": {
+        "url": "https://agentavow.com/api/v1/public/scan/package/npm/@modelcontextprotocol/server-memory?version=2026.8.31"
+      }
+    },
+    {
+      "path": "AV-05/case.json",
+      "sha256": "6188591ad61cb9f303aa8047818c5618bd96d2736302fe661dd135bbf7ffce4e",
+      "size": 1610
+    },
+    {
+      "path": "AV-05/fetch-log/artifact.headers.txt",
+      "sha256": "e2d1cf19e52b2834729ba45f012116e8f24362430bde8916fc246853a7f3e0c1",
+      "size": 731
+    },
+    {
+      "path": "AV-05/fetch-log/attestation.headers.txt",
+      "sha256": "5b7b008ab6de3bbb69700d3147cde073493df0fe9cc3bfd71683b6fbf63630fb",
+      "size": 1163
+    },
+    {
+      "path": "AV-05/fetch-log/jwks.headers.txt",
+      "sha256": "7cfdfa9841a2b4904b016ddbb8a01ee135fc6c740aa9c90e2d38be432d6444d0",
+      "size": 1102
+    },
+    {
+      "path": "AV-05/fetch-log/key-revocations.headers.txt",
+      "sha256": "2f4e5599bbcc03168ac1da8b49b595f98a4d548bde74260bc58b4e4de79e6bd0",
+      "size": 1102
+    },
+    {
+      "path": "AV-05/fetch-log/packument.headers.txt",
+      "sha256": "09ee8ec73e76115ee78d7d58bef1492b960af2d5c604027e265da502ea2c2b06",
+      "size": 720
+    },
+    {
+      "path": "AV-05/keys/jwks.json",
+      "sha256": "32cb562f1ea4d99676826012cf63cc79f7d3eb99ca69f0180c51e8f1e55fce04",
+      "size": 4159,
+      "source": {
+        "url": "https://agentavow.com/.well-known/jwks.json"
+      }
+    },
+    {
+      "path": "AV-05/keys/key-revocations.json",
+      "sha256": "ed7b35d7ce50d9a26bb15d749c3f2190dbbcc8db888e8d7fae508bba7469530c",
+      "size": 1441,
+      "source": {
+        "url": "https://agentavow.com/.well-known/key-revocations.json"
+      }
+    },
+    {
+      "path": "AV-05/keys/trusted-keys.json",
+      "sha256": "14649aebacc794e21fe1261ba1215c32645be17221bf1ad709fd81a1827aba77",
+      "size": 685
+    },
+    {
+      "path": "AV-05/registry/packument.json",
+      "sha256": "1bb4a07d2d9054b804677c44b1e1208eea2b2bae4334ff472f7a0f68a849b1b7",
+      "size": 85828,
+      "source": {
+        "url": "https://registry.npmjs.org/@modelcontextprotocol%2fserver-memory"
+      }
+    },
+    {
+      "path": "AV-06/artifact/synthetic-artifact.txt",
+      "sha256": "a6cb8bf4145ea9bced4f524d3de5213556058c99d9d121e3cd1c6fce8577399c",
+      "size": 147
+    },
+    {
+      "path": "AV-06/attestation.jws",
+      "sha256": "4e90b5694b6b6d3b48b171ee3f6d5235165b97aaa8052a2a00a47d2aeb467deb",
+      "size": 1532
+    },
+    {
+      "path": "AV-06/case.json",
+      "sha256": "6562d9e81cd1dc38ad53c3a6c6004a1a240bde215f7c44b1937650be873e56bc",
+      "size": 992
+    },
+    {
+      "path": "AV-06/keys/jwks.json",
+      "sha256": "dd3cebbd2637f766fa910e63faf00f757b7d8028dec6404b566a99c6c8d33795",
+      "size": 214
+    },
+    {
+      "path": "AV-06/keys/key-revocations.json",
+      "sha256": "169a11e878ffd12e53150d8ecf555208a46f38e98d0c885ab90f2e15867173b6",
+      "size": 1779
+    },
+    {
+      "path": "AV-06/keys/trusted-keys.json",
+      "sha256": "14322041ecded42d385a50de09c6043921bbf732708c5fde87a938f838060ebc",
+      "size": 1024
+    },
+    {
+      "path": "INSTRUCTIONS.md",
+      "sha256": "e21cf38315b3761261934371a0a7f8016f5f9bcc39914cc591aa527c027e7a33",
+      "size": 3166
+    }
+  ]
+}

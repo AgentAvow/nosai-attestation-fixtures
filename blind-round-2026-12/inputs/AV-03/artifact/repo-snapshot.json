@@ -1,0 +1,14 @@
+{
+  "type": "nosai-fixture-repo-snapshot-v1",
+  "description": "A synthetic GitHub repository snapshot: every file of the repository, path and UTF-8 content. Not a real repository.",
+  "files": [
+    {
+      "path": "SKILL.md",
+      "content": "---\nname: example-greeting\ndescription: Synthetic skill for a NOSAI blind-round fixture. Replies with a greeting. Contains no code.\n---\n\n# Example greeting\n\nReply to the user with a short greeting. The wording is in references/example-skill.md.\n"
+    },
+    {
+      "path": "references/example-skill.md",
+      "content": "# Example wording\n\nSay: \"Hello from a synthetic fixture.\"\n"
+    }
+  ]
+}

@@ -1,0 +1,3 @@
+Synthetic artifact for a NOSAI-Federation blind-round case.
+It contains no code and is not a real package.
+nonce: 3181c42986e2f0810992acb42595ca54
